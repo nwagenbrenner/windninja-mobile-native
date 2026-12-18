@@ -1,0 +1,12 @@
+name: WindNinja
+targets:
+  WindNinja:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [App.swift]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nwagenbrenner.windninja
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: WindNinja Mobile
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES

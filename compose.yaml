@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    user: "${HOST_UID}:${HOST_GID}"
+    environment:
+      API_TOKEN: ${API_TOKEN:?Set API_TOKEN}
+    volumes: ["./data:/app/data"]
+    ports: ["127.0.0.1:8787:8000"]

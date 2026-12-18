@@ -1,0 +1,8 @@
+data/
+.env
+__pycache__/
+build/
+.gradle/
+*.xcodeproj/
+local.properties
+.venv/
